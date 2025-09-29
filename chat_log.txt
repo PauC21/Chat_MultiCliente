@@ -1,0 +1,11 @@
+[2025-09-28 18:43:21] SYSTEM: Usuario autenticado alejandra desde ('127.0.0.1', 51084)
+[2025-09-28 18:43:28] alejandra: Hola ser
+[2025-09-28 18:43:42] alejandra: holaaa
+[2025-09-28 18:44:00] SYSTEM: Usuario autenticado juan desde ('127.0.0.1', 54594)
+[2025-09-28 18:44:03] juan: hola ser
+[2025-09-28 18:44:32] juan: holaaa
+[2025-09-28 18:46:25] alejandra: hola juan, como estas? hablas con paula
+[2025-09-28 18:46:41] juan: hola paula, que tal todo?
+[2025-09-28 18:46:49] alejandra: bien, bien y tu?
+[2025-09-28 18:48:35] SYSTEM: juan se desconectó (('127.0.0.1', 54594))
+[2025-09-28 18:48:46] SYSTEM: alejandra se desconectó (('127.0.0.1', 51084))

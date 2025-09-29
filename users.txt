@@ -1,0 +1,4 @@
+admin:admin
+alejandra:miClave123
+juan:secreto
+maria:0000
