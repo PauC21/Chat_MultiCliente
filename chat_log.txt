@@ -9,3 +9,20 @@
 [2025-09-28 18:46:49] alejandra: bien, bien y tu?
 [2025-09-28 18:48:35] SYSTEM: juan se desconectó (('127.0.0.1', 54594))
 [2025-09-28 18:48:46] SYSTEM: alejandra se desconectó (('127.0.0.1', 51084))
+[2025-09-29 18:15:58] SYSTEM: Usuario autenticado juan desde ('127.0.0.1', 64370)
+[2025-09-29 18:16:01] juan: Hola
+[2025-09-29 18:16:29] SYSTEM: Usuario autenticado maria desde ('127.0.0.1', 55451)
+[2025-09-29 18:16:32] maria: Hola
+[2025-09-29 18:16:42] juan: como estas?
+[2025-09-29 18:16:49] maria: Bien y tu?
+[2025-09-29 18:25:04] SYSTEM: maria se desconectó (('127.0.0.1', 55451))
+[2025-09-29 18:25:15] SYSTEM: juan se desconectó (('127.0.0.1', 64370))
+[2025-09-30 19:45:38] SYSTEM: Usuario autenticado juan desde ('127.0.0.1', 56865)
+[2025-09-30 19:45:51] juan: Hola
+[2025-09-30 19:46:26] SYSTEM: Usuario autenticado maria desde ('127.0.0.1', 49673)
+[2025-09-30 19:46:31] maria: Hola
+[2025-09-30 19:47:42] juan: como estas?
+[2025-09-30 19:47:54] maria: bien y tu? que tal todo?
+[2025-09-30 19:48:37] juan: adios
+[2025-09-30 19:48:39] SYSTEM: juan se desconectó (('127.0.0.1', 56865))
+[2025-09-30 19:48:42] SYSTEM: maria se desconectó (('127.0.0.1', 49673))
